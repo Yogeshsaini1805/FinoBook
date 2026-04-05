@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { Role } from '../types';
 
-const ADMIN_PASSWORD = 'admin@2026';
+const ADMIN_PASSWORD = 'yogeshsaini123';
 
 interface AuthState {
   isAuthenticated: boolean;
